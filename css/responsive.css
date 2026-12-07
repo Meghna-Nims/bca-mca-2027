@@ -2957,7 +2957,7 @@
   }
 
   /* founders */
-  .founder-cards-section{padding:35px 0}
+  .founder-cards-section{padding:0}
   .founder-cards-section .row{row-gap:16px!important}
   .founder-card{height:460px;max-width:420px;border-radius:12px}
   .founder-card-content{width:65%;padding:17px 0 12px 14px}

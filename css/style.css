@@ -247,14 +247,13 @@ display:block;width:max-content;max-width:100%;background:linear-gradient(90deg,
   width: min(100%, 550px);
   margin-top: 22px;
   padding: 10px 8px;
-  /* border: 1px solid rgba(255, 255, 255, .20);
+  border: 1px solid rgba(255, 255, 255, .20);
   border-radius: 15px;
   background: rgba(255, 255, 255, .13);
   box-shadow: 0 5px 22px rgba(0, 0, 0, .10);
   backdrop-filter: blur(7px);
-  -webkit-backdrop-filter: blur(7px); */
+  -webkit-backdrop-filter: blur(7px);
 }
-
 .btech-cs-hero .benefit-item {
   display: flex;
   flex-direction: column;
@@ -296,7 +295,18 @@ display:block;width:max-content;max-width:100%;background:linear-gradient(90deg,
   font-weight: 400;
   line-height: 1.45;
 }
+.btech-cs-hero .admission-form-heading {
+  background: #ed0008;
+  padding: 20px;
+  text-align: center;
+}
 
+.btech-cs-hero .admission-form-heading h2 {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
 .btech-cs-hero .form-placeholder {
   align-self: center;
   width: 100%;
@@ -3770,7 +3780,7 @@ body.leader-modal-open{overflow:hidden}
 .nims-footer-address p {
     margin: 0;
     color: #929292;
-    font-size: 14px;
+    font-size: 18px;
     line-height: 1.5;
     font-weight: 400;
 }
